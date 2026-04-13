@@ -10,6 +10,7 @@
 4. 需要跑代码时看 [notes/03_案例运行说明.md](notes/03_案例运行说明.md)。
 5. 面前最后 30 分钟看 [notes/04_一面速查清单.md](notes/04_一面速查清单.md)。
 6. Linux C++ 高频面经补充看 [notes/05_LinuxCpp面经高频补充.md](notes/05_LinuxCpp面经高频补充.md)。
+7. 如果要练习团队协作流程，看 [notes/06_GitHub_PR流程.md](notes/06_GitHub_PR流程.md)。
 
 ## 目录说明
 

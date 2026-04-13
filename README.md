@@ -9,6 +9,7 @@ Linux C++ / C++ / Qt interview preparation notes and runnable examples.
 - Standard C++ runnable cases: [cpp_interview_cases](cpp_interview_cases)
 - Linux-only runnable cases: [linux_interview_cases](linux_interview_cases)
 - Qt + CMake example: [qt_interview_cases](qt_interview_cases)
+- GitHub PR workflow: [interview_prep/notes/06_GitHub_PR流程.md](interview_prep/notes/06_GitHub_PR流程.md)
 
 ## Quick run
 
@@ -36,4 +37,3 @@ make run
 Qt example:
 
 Open `qt_interview_cases/signal_slot_timer/CMakeLists.txt` with Qt Creator, or follow the command-line instructions in [qt_interview_cases/README.md](qt_interview_cases/README.md).
-
