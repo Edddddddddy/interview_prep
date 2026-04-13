@@ -1,0 +1,30 @@
+# Build outputs
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+!linux_interview_cases/Makefile
+*.o
+*.obj
+*.exe
+*.ilk
+*.pdb
+*.a
+*.lib
+*.dll
+*.so
+*.dylib
+
+# Generated demos
+cpp_interview_chunk_demo.bin
+chunk_demo.bin
+sendfile_src.txt
+sendfile_dst.txt
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
